@@ -1,0 +1,37 @@
+{
+ "slug": "my-story",
+ "title": "My map story",
+ "plates": {
+  "globe": [
+   -60,
+   84.9,
+   -180,
+   179.9,
+   3
+  ],
+  "world": [
+   8,
+   80,
+   -170,
+   60,
+   5
+  ]
+ },
+ "voice": {
+  "take": "voice/take.mp3",
+  "words": "voice/take_words.json",
+  "plan_words": null
+ },
+ "vo": 0.1,
+ "tail": 1.4,
+ "music": {
+  "raw": "assets/audio/music-raw.wav",
+  "volume": 0.085,
+  "target_db": -21.0,
+  "end_db": -22.0,
+  "end_from": null,
+  "dips": [],
+  "fade_out": 1.8
+ },
+ "sfx": []
+}
